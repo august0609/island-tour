@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- sun -->
+    <path
+        android:fillColor="#FFE27A"
+        android:pathData="M69,28 C73.97,28 78,32.03 78,37 C78,41.97 73.97,46 69,46 C64.03,46 60,41.97 60,37 C60,32.03 64.03,28 69,28 Z" />
+
+    <!-- island hill -->
+    <path
+        android:fillColor="#6FBE5E"
+        android:pathData="M18,68 C24,58 34,52 44,50 C52,42 64,42 72,50 C82,54 88,60 90,68 Z" />
+
+    <!-- house roof -->
+    <path
+        android:fillColor="#E2604E"
+        android:pathData="M40,54 L53,40 L66,54 Z" />
+
+    <!-- house wall -->
+    <path
+        android:fillColor="#FFF2D8"
+        android:pathData="M44,52 H62 V65 H44 Z" />
+
+    <!-- door -->
+    <path
+        android:fillColor="#7A5234"
+        android:pathData="M51,57 H56 V65 H51 Z" />
+
+    <!-- window -->
+    <path
+        android:fillColor="#A9DDF5"
+        android:pathData="M57.5,56 H60.5 V60 H57.5 Z" />
+
+    <!-- water -->
+    <path
+        android:fillColor="#43B7DB"
+        android:pathData="M14,68 H94 V90 H14 Z" />
+
+    <!-- wave highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#EAFBFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M18,75 C25,71 32,79 40,75 C48,71 55,79 63,75 C71,71 78,79 86,75 C90,73 93,75 95,76" />
+</vector>
